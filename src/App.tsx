@@ -1,5 +1,6 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PlaybookBridge } from "@/components/PlaybookBridge";
 import { TermSheet } from "@/components/TermSheet";
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
 
       <main className="mx-auto max-w-[720px] px-6 pb-16">
         <TermSheet />
+        <PlaybookBridge text="You know what the clauses mean. theProcess shows you which to fight for, and how." />
       </main>
 
       <Footer />
