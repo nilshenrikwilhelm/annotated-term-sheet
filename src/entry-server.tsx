@@ -1,4 +1,5 @@
 import { renderToString } from "react-dom/server";
+import { CONNECTOR_LIVE } from "@/lib/connector";
 import App from "./App";
 import { clauseGuide } from "@/lib/for-ai";
 
@@ -12,8 +13,8 @@ export const llms = () => `# The annotated term sheet
 Tool: https://terms.theplaybook.tech
 
 ${clauseGuide}
-
+${CONNECTOR_LIVE ? `
 ## Live access for AI assistants
 
 thePlaybook also runs a remote MCP server covering funding routes, benchmarks, investors, grants and term sheets: https://mcp.theplaybook.tech/llms.txt (CHF 50, paid once, included with the course).
-`;
+` : ""}`;

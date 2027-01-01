@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { CONNECTOR_LIVE } from "@/lib/connector";
 
 interface UseWithAIProps {
   /** One line on what gets copied. */
@@ -34,12 +35,14 @@ export function UseWithAI({ text, getPrompt }: UseWithAIProps) {
             {status === "copied" ? "Copied, now paste it" : status === "failed" ? "Your browser blocked the copy" : "Copy for my AI"}
           </span>
         </Button>
-        <a
-          href="https://mcp.theplaybook.tech"
-          className="text-sm font-medium text-neutral-950 underline underline-offset-2 hover:text-neutral-600"
-        >
-          Or connect thePlaybook, CHF 50 →
-        </a>
+        {CONNECTOR_LIVE && (
+          <a
+            href="https://mcp.theplaybook.tech"
+            className="text-sm font-medium text-neutral-950 underline underline-offset-2 hover:text-neutral-600"
+          >
+            Or connect thePlaybook, CHF 50 →
+          </a>
+        )}
       </div>
     </div>
   );
