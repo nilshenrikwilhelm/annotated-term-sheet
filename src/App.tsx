@@ -1,6 +1,8 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PlaybookBridge } from "@/components/PlaybookBridge";
+import { UseWithAI } from "@/components/UseWithAI";
+import { termSheetPrompt } from "@/lib/for-ai";
 import { TermSheet } from "@/components/TermSheet";
 
 function App() {
@@ -25,6 +27,12 @@ function App() {
 
       <main className="mx-auto max-w-[720px] px-6 pb-16">
         <TermSheet />
+        <div className="mb-6">
+          <UseWithAI
+            text="Copies this whole guide with instructions. Paste it into your assistant, add your own term sheet, and get it read clause by clause."
+            getPrompt={termSheetPrompt}
+          />
+        </div>
         <PlaybookBridge text="You know what the clauses mean. theProcess shows you which to fight for, and how." />
       </main>
 
