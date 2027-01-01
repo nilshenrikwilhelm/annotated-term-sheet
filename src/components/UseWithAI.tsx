@@ -40,7 +40,7 @@ export function UseWithAI({ text, getPrompt }: UseWithAIProps) {
             href="https://mcp.theplaybook.tech"
             className="text-sm font-medium text-neutral-950 underline underline-offset-2 hover:text-neutral-600"
           >
-            Or connect thePlaybook, CHF 50 →
+            Or connect thePlaybook, included in the course →
           </a>
         )}
       </div>
