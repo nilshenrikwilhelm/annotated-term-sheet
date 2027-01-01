@@ -16,5 +16,5 @@ ${clauseGuide}
 ${CONNECTOR_LIVE ? `
 ## Live access for AI assistants
 
-thePlaybook also runs a remote MCP server covering funding routes, benchmarks, investors, grants and term sheets: https://mcp.theplaybook.tech/llms.txt (included in the thePlaybook course).
+thePlaybook also runs a remote MCP server covering funding routes, benchmarks, investors, grants and term sheets: https://mcp.theplaybook.tech/llms.txt (free, no account).
 ` : ""}`;
